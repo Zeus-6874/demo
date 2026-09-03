@@ -1,0 +1,11 @@
+-r requirements.txt
+torch==2.5.1
+torchvision==0.20.1
+einops>=0.7
+huggingface-hub>=0.34,<1.0
+omegaconf>=2.3
+Pillow>=9.5
+safetensors>=0.4
+tqdm>=4.66
+# Install the official ABot-Recon repository as a package:
+# pip install -e /path/to/ABot-Recon

@@ -1,0 +1,13 @@
+-r requirements.txt
+torch>=2
+xformers
+trimesh
+einops
+huggingface_hub
+imageio
+omegaconf
+e3nn
+pycolmap
+safetensors
+# Install the official DA3 repository as a package:
+# pip install -e /path/to/Depth-Anything-3
